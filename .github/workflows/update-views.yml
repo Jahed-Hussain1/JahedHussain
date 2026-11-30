@@ -1,0 +1,41 @@
+name: Update view counts
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"     # every 6 hours (GitHub may start it a few minutes late)
+  workflow_dispatch:            # lets you run it by hand: Actions tab > Update view counts > Run workflow
+
+permissions:
+  contents: write               # needed to save data/views.json back into the repo
+  pages: write                  # needed to ask GitHub Pages to rebuild
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch YouTube view counts
+        run: node scripts/update-views.js
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Save changes
+        id: commit
+        run: |
+          if git diff --quiet -- data/views.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "views-bot"
+            git config user.email "views-bot@users.noreply.github.com"
+            git add data/views.json
+            git commit -m "Update view counts"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Ask GitHub Pages to rebuild
+        if: steps.commit.outputs.changed == 'true'
+        run: gh api --method POST "/repos/${{ github.repository }}/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}

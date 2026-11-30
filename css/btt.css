@@ -1,0 +1,180 @@
+/* Styles for the "Behind the Thumbnail" (#BTT) pages in /btt.
+   Builds on portfolio.css (colours, nav, buttons) — load that first. */
+
+.btt-article {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: calc(var(--nav-h) + var(--safe-t) + 2rem) clamp(1rem, 4vw, 2rem) 4rem;
+}
+
+.btt-eyebrow {
+    color: var(--brand-soft);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.btt-title {
+    font-size: clamp(1.7rem, 4.5vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+    margin-bottom: 0.6rem;
+    text-wrap: balance;
+}
+
+.btt-meta {
+    color: var(--text-faint);
+    font-size: 0.88rem;
+    margin-bottom: 1.75rem;
+}
+
+.btt-hero {
+    margin: 0 0 2.25rem;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--bg-card);
+    box-shadow: var(--shadow-card);
+}
+.btt-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+.btt-article h2 {
+    font-size: clamp(1.15rem, 2.4vw, 1.4rem);
+    font-weight: 600;
+    margin: 2.25rem 0 0.75rem;
+}
+
+.btt-article p {
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    max-width: 68ch;
+}
+
+/* Grid for the "ideas that didn't make it" images */
+.btt-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 0.5rem;
+}
+.btt-gallery figure {
+    margin: 0;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+.btt-gallery img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.btt-gallery figcaption {
+    padding: 0.6rem 0.8rem 0.8rem;
+    font-size: 0.84rem;
+    color: var(--text-soft);
+}
+
+.btt-back {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+}
+
+/* ---------- Added for longer write-ups ---------- */
+
+/* "At a glance" card under the main image */
+.btt-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.1rem 1.5rem;
+    margin: 0 0 2.5rem;
+    padding: 1.25rem 1.4rem;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+.btt-summary dt {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--brand-soft);
+    margin-bottom: 0.2rem;
+}
+.btt-summary dd {
+    margin: 0;
+    font-size: 0.93rem;
+    line-height: 1.5;
+    color: var(--text);
+}
+
+/* Lists */
+.btt-article ul,
+.btt-article ol {
+    color: var(--text-soft);
+    line-height: 1.7;
+    padding-left: 1.3rem;
+    margin: 0 0 1.1rem;
+    max-width: 68ch;
+}
+.btt-article li { margin-bottom: 0.45rem; }
+.btt-article li strong { color: var(--text); font-weight: 600; }
+
+/* A single figure with a caption */
+.btt-figure {
+    margin: 1.5rem 0;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+.btt-figure img { width: 100%; height: auto; display: block; }
+.btt-figure figcaption {
+    padding: 0.65rem 0.9rem 0.85rem;
+    font-size: 0.84rem;
+    color: var(--text-soft);
+}
+
+/* Before / after (two images side by side, stacked on phones) */
+.btt-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+.btt-compare figure {
+    margin: 0;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+.btt-compare img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.btt-compare figcaption {
+    padding: 0.65rem 0.9rem 0.85rem;
+    font-size: 0.84rem;
+    color: var(--text-soft);
+}
+.btt-compare .btt-label {
+    display: inline-block;
+    margin-right: 0.4rem;
+    padding: 0.05rem 0.5rem;
+    border-radius: 4px;
+    background: rgba(229, 9, 26, 0.18);
+    color: var(--brand-soft);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+@media (max-width: 640px) {
+    .btt-compare { grid-template-columns: 1fr; }
+}
+
+/* Highlighted takeaway */
+.btt-callout {
+    margin: 1.75rem 0;
+    padding: 1rem 1.25rem;
+    background: var(--bg-card);
+    border-left: 3px solid var(--brand);
+    border-radius: 0 var(--radius) var(--radius) 0;
+}
+.btt-callout p { margin: 0; color: var(--text); }

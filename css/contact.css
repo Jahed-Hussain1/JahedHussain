@@ -1,0 +1,153 @@
+/* Styles for contact.html. Builds on portfolio.css (colours, nav, buttons, footer). */
+
+.contact-page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: calc(var(--nav-h) + var(--safe-t) + 2rem) clamp(1rem, 4vw, 2rem) 3rem;
+}
+
+.contact-eyebrow {
+    color: var(--brand-soft);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin: 0 0 0.5rem;
+}
+
+.contact-title {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.12;
+    margin: 0 0 0.6rem;
+}
+
+.contact-intro {
+    color: var(--text-soft);
+    margin: 0 0 1.6rem;
+    max-width: 52ch;
+}
+
+.contact-card {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: clamp(1.1rem, 4vw, 1.8rem);
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.contact-field { margin-bottom: 1.1rem; min-width: 0; }
+
+.contact-field label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-soft);
+    margin-bottom: 0.4rem;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    font: inherit;
+    font-size: 1rem; /* 16px+ stops iPhones zooming in on focus */
+    color: var(--text);
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    padding: 0.7rem 0.85rem;
+    transition: border-color var(--ease), box-shadow var(--ease);
+}
+
+.contact-field textarea { resize: vertical; min-height: 140px; line-height: 1.5; }
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    outline: none;
+    border-color: var(--brand-soft);
+    box-shadow: 0 0 0 3px rgba(229, 9, 26, 0.25);
+}
+
+.contact-field.has-error input,
+.contact-field.has-error textarea { border-color: var(--brand-soft); }
+
+.contact-error {
+    color: var(--brand-soft);
+    font-size: 0.82rem;
+    margin: 0.35rem 0 0;
+    min-height: 0;
+}
+.contact-error:empty { display: none; }
+
+.contact-count {
+    text-align: right;
+    font-size: 0.75rem;
+    color: var(--text-faint);
+    margin: 0.3rem 0 0;
+}
+
+/* Spam trap: moved off-screen (not display:none, so simple bots still fill it) */
+.contact-hp {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.contact-submit { width: 100%; justify-content: center; margin-top: 0.4rem; }
+.contact-submit[disabled] { opacity: 0.55; cursor: not-allowed; }
+
+.contact-status {
+    margin: 0.9rem 0 0;
+    font-size: 0.92rem;
+    color: var(--text-soft);
+    min-height: 1.4em;
+}
+.contact-status.is-error { color: var(--brand-soft); }
+
+.contact-setup {
+    background: rgba(255, 190, 60, 0.08);
+    border: 1px solid rgba(255, 190, 60, 0.35);
+    border-radius: var(--radius-sm);
+    color: #ffd27a;
+    font-size: 0.85rem;
+    padding: 0.8rem 1rem;
+    margin-bottom: 1.2rem;
+}
+.contact-setup code { background: rgba(255,255,255,0.08); padding: 0.1em 0.35em; border-radius: 3px; }
+
+.contact-done { text-align: center; padding: 1.5rem 0.5rem; }
+.contact-done i { font-size: 2.6rem; color: #46d369; }
+.contact-done h2 { margin: 0.8rem 0 0.4rem; font-size: 1.5rem; }
+.contact-done p { color: var(--text-soft); margin: 0 0 1.4rem; }
+
+.contact-privacy {
+    color: var(--text-faint);
+    font-size: 0.8rem;
+    margin: 1rem 0 0;
+    text-align: center;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.1rem;
+    margin-top: 1rem;
+    font-size: 1.3rem;
+}
+.contact-links a { color: var(--text-soft); }
+.contact-links a:hover { color: var(--text); }
+.contact-links:empty { display: none; }
+
+@media (max-width: 560px) {
+    .contact-row { grid-template-columns: 1fr; gap: 0; }
+}

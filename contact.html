@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Contact | Video Editing Portfolio</title>
+    <meta name="description" content="Get in touch about video editing, thumbnail design and content production.">
+    <link rel="stylesheet" href="css/portfolio.css?v=11">
+    <link rel="stylesheet" href="css/contact.css?v=11">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <meta name="theme-color" content="#0b0b0d">
+</head>
+<body class="portfolio">
+
+    <header class="pf-nav scrolled">
+        <a class="pf-brand" href="index.html"><span class="dot">●</span><span class="brand-word">Showreel</span></a>
+        <a class="btn btn-secondary" href="index.html#pf-rows"><i class="fas fa-arrow-left"></i> Back to my work</a>
+    </header>
+
+    <main class="contact-page">
+        <p class="contact-eyebrow">Contact</p>
+        <h1 class="contact-title" id="contact-title">Let's work together</h1>
+        <p class="contact-intro" id="contact-intro">Tell me about your project and I'll get back to you.</p>
+
+        <div class="contact-card">
+
+            <!-- Shown only while testing on your own computer, when the form isn't connected yet -->
+            <div class="contact-setup" id="contact-setup" hidden></div>
+
+            <form id="contact-form" novalidate>
+                <div class="contact-row">
+                    <div class="contact-field">
+                        <label for="cf-name">Your name</label>
+                        <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+                        <p class="contact-error" id="cf-name-err" role="alert"></p>
+                    </div>
+                    <div class="contact-field">
+                        <label for="cf-email">Your email</label>
+                        <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+                        <p class="contact-error" id="cf-email-err" role="alert"></p>
+                    </div>
+                </div>
+
+                <div class="contact-field">
+                    <label for="cf-topic">What's it about?</label>
+                    <select id="cf-topic" name="topic"></select>
+                </div>
+
+                <div class="contact-field">
+                    <label for="cf-message">Message</label>
+                    <textarea id="cf-message" name="message" rows="6" maxlength="3000" required></textarea>
+                    <p class="contact-count"><span id="cf-count">0</span> / 3000</p>
+                    <p class="contact-error" id="cf-message-err" role="alert"></p>
+                </div>
+
+                <!-- Spam trap: real people never see or fill this in. Leave it here. -->
+                <div class="contact-hp" aria-hidden="true">
+                    <label for="cf-website">Leave this field empty</label>
+                    <input id="cf-website" type="text" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <button class="btn btn-primary contact-submit" id="cf-submit" type="submit">
+                    <i class="fas fa-paper-plane"></i> <span>Send message</span>
+                </button>
+                <p class="contact-status" id="cf-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="contact-done" id="contact-done" hidden>
+                <i class="fas fa-circle-check"></i>
+                <h2>Message sent</h2>
+                <p id="contact-done-text">Thanks for getting in touch. I'll reply as soon as I can.</p>
+                <a class="btn btn-primary" href="index.html#pf-rows"><i class="fas fa-arrow-left"></i> Back to my work</a>
+            </div>
+
+            <noscript><p class="contact-status is-error">The contact form needs JavaScript turned on.</p></noscript>
+        </div>
+
+        <p class="contact-privacy">Your message is sent securely to me and isn't shared with anyone.</p>
+        <div class="contact-links" id="contact-links"></div>
+    </main>
+
+    <footer class="pf-footer"></footer>
+
+    <script src="js/portfolio-data.js?v=11"></script>
+    <script src="js/contact.js?v=11"></script>
+</body>
+</html>

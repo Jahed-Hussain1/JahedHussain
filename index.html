@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Showreel — Video Editing Portfolio</title>
+    <meta name="description" content="A portfolio of edited videos — commercials, music videos, weddings and short-form edits.">
+    <link rel="stylesheet" href="css/portfolio.css?v=11">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <meta name="theme-color" content="#0b0b0d">
+</head>
+<body class="portfolio">
+
+    <!-- Nav -->
+    <header class="pf-nav" id="pf-nav">
+        <div class="pf-nav-left">
+            <div class="pf-brand"><span class="dot">●</span><span class="brand-word">Showreel</span></div>
+            <nav class="pf-links">
+                <a href="#" class="active">Home</a>
+                <a href="#pf-rows">Work</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+        <div class="pf-nav-right">
+            <label class="pf-search">
+                <i class="fas fa-search"></i>
+                <input type="text" id="pf-search-input" placeholder="Search edits...">
+            </label>
+            <button class="pf-menu-btn" id="pf-menu-btn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile sidebar -->
+    <div class="pf-sidebar-overlay" id="pf-sidebar-overlay"></div>
+    <aside class="pf-sidebar" id="pf-sidebar">
+        <div class="pf-sidebar-header">
+            <div class="pf-brand"><span class="dot">●</span> Showreel</div>
+            <button id="pf-sidebar-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+        </div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#pf-rows">Work</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </aside>
+
+    <!-- About -->
+    <section class="pf-about">
+        <div class="pf-about-bg" id="pf-about-bg"></div>
+        <div class="pf-about-content">
+            <h1 class="pf-about-name" id="pf-about-name">Loading…</h1>
+            <p class="pf-about-tagline" id="pf-about-tagline"></p>
+            <p class="pf-about-bio" id="pf-about-bio"></p>
+            <div class="pf-about-actions">
+                <button class="btn btn-primary" id="pf-about-work-btn"><i class="fas fa-th-large"></i> See my work</button>
+                <a class="btn btn-secondary" id="pf-about-contact-btn" href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section jump nav -->
+    <nav class="pf-filters" id="pf-jump-nav" aria-label="Jump to section"></nav>
+
+    <!-- Rows -->
+    <main class="pf-rows" id="pf-rows"></main>
+
+    <!-- Footer -->
+    <footer class="pf-footer">
+        <div>
+            <strong>Showreel</strong>
+            <p>Video editing portfolio. Built to browse, not to buffer.</p>
+        </div>
+    </footer>
+
+    <!-- Video modal -->
+    <div class="pf-modal" id="pf-modal">
+        <div class="pf-modal-inner">
+            <button class="pf-modal-close" id="pf-modal-close" aria-label="Close player"><i class="fas fa-times"></i></button>
+            <div class="pf-modal-media" id="pf-modal-media"></div>
+            <div class="pf-modal-body">
+                <h2 class="pf-modal-title" id="pf-modal-title"></h2>
+                <p class="pf-modal-desc" id="pf-modal-desc"></p>
+                <div class="pf-modal-meta" id="pf-modal-meta"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/portfolio-data.js?v=11"></script>
+    <script src="js/portfolio.js?v=11"></script>
+</body>
+</html>
