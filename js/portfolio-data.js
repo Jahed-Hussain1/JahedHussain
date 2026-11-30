@@ -798,14 +798,14 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "16:9",
         thumbnail: "assets/thumbnails/OT/GTA-6-overpowered.jpg",
     },
-    {
-        id: "gta6-items",
-        title: "These Items Are TOO GOOD to Miss in GTA 6! (Secret Rewards)",
-        description: "Don't make the mistake of missing these important items in GTA 6! 🚨...",
-        category: "Thumbnail Ideas",
-        orientation: "16:9",
-        thumbnail: "assets/thumbnails/OT/temp.jpg",
-    },
+    //{
+    //    id: "gta6-items",
+    //    title: "These Items Are TOO GOOD to Miss in GTA 6! (Secret Rewards)",
+    //    description: "Don't make the mistake of missing these important items in GTA 6! 🚨...",
+    //    category: "Thumbnail Ideas",
+    //    orientation: "16:9",
+    //    thumbnail: "assets/thumbnails/OT/temp.jpg",
+    //},
     {
         id: "gta6-wanted-level",
         title: "NEVER Get Busted Again! GTA 6 Wanted Level Trick!",
