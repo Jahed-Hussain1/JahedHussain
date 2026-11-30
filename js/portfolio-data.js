@@ -69,7 +69,7 @@ window.ABOUT_BACKGROUND = {
 window.ABOUT_INFO = {
     name: "Jahed Hussain",
     tagline: "Digital Content Producer · Video Content Specialist",
-    bio: "6+ years delivering digital content for globally recognised brands, including Sony Pictures Television and NBC Universal, through agency partnerships. \n\nHere are some of the work I've edited, created thumbnails for and published.",
+    bio: "Experience delivering digital content for globally recognised brands, including Sony Pictures Television and NBC Universal, through agency partnerships. \n\nHere are some of the work I've edited, created thumbnails for and published.",
     ctaContactLabel: "Contact",
     ctaContactHref: "contact.html"
 };
