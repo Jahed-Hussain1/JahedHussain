@@ -798,14 +798,6 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "16:9",
         thumbnail: "assets/thumbnails/OT/GTA-6-overpowered.jpg",
     },
-    //{
-    //    id: "gta6-items",
-    //    title: "These Items Are TOO GOOD to Miss in GTA 6! (Secret Rewards)",
-    //    description: "Don't make the mistake of missing these important items in GTA 6! 🚨...",
-    //    category: "Thumbnail Ideas",
-    //    orientation: "16:9",
-    //    thumbnail: "assets/thumbnails/OT/temp.jpg",
-    //},
     {
         id: "gta6-wanted-level",
         title: "NEVER Get Busted Again! GTA 6 Wanted Level Trick!",
@@ -814,6 +806,14 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "16:9",
         thumbnail: "assets/thumbnails/OT/gta6-lose-instantly-1.jpg",
         btt: "btt/gta6-wanted-level.html",
+    },
+    {
+        id: "gta6-v-rdr2",
+        title: "Jason vs Arthur Morgan: Rockstar's MOST DANGEROUS Character?",
+        description: "Jason Duval vs Arthur Morgan... but which Rockstar character is REALLY the most dangerous? 🔥...",
+        category: "Thumbnail Ideas",
+        orientation: "16:9",
+       thumbnail: "assets/thumbnails/OT/Jason-VS-Arthur.jpg",
     },
     {
         id: "dbd-blight-story",
