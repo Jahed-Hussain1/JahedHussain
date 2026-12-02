@@ -370,7 +370,16 @@ window.PORTFOLIO_VIDEOS = [
         views: 142897,
         source: { type: "tiktok", id: "7613710717044215062" }
     },
-
+    {
+        id: "outlander2",
+        title: "This reunion hit different 🔥",
+        category: "TikTok",
+        orientation: "9:16",
+        thumbnail: "assets/tiktok/thumbnails/reunion.webp",
+        duration: "0:40",
+        views: 99233,
+        source: { type: "tiktok", id: "7532520055846784278" }
+    },
 
 
 
