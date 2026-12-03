@@ -420,7 +420,7 @@ img { max-width: 100%; display: block; }
 
 .pf-row {
     display: flex;
-    align-items: stretch;
+    align-items: flex-start; /* mixed 16:9 + vertical cards keep their own height */
     gap: 0.9rem;
     overflow-x: auto;
     scroll-behavior: smooth;

@@ -465,12 +465,7 @@
             const link = document.createElement('a');
             link.className = 'pf-filter-pill';
             link.href = `#section-${section.id}`;
-        if (section.pillText) {
-        link.textContent = section.title;
-        if (section.pillColor) link.style.color = section.pillColor;
-        } else {
-        applyLogo(link, section.logo, section.title, 'pf-pill-logo', (section.logoScale ?? section.logoscale));
-        }
+            applyLogo(link, section.logo, section.title, 'pf-pill-logo', (section.logoScale ?? section.logoscale));
             el.jumpNav.appendChild(link);
         });
     }
