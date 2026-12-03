@@ -91,7 +91,7 @@ window.PORTFOLIO_SECTIONS = [
     { id: "youtube",              title: "YouTube",           logo: "assets/logos/youtube.png",            categories: ["YouTube"] },
     { id: "tiktok",               title: "TikTok",            logo: "assets/logos/tiktok.png",             categories: ["TikTok"] },
     { id: "swathq",               title: "S.W.A.T H.Q.",      categories: ["swathq"] },
-    { id: "breaking-bad",         title: "Breaking Bad",      logo: "assets/logos/breaking-bad.png",       logoScale: 1.6,                    categories: ["breaking-bad"] },
+    { id: "breaking-bad",         title: "Breaking Bad",      pillText: true, pillColor: "#2fa84f" logo: "assets/logos/breaking-bad.png",       logoScale: 1.6,                    categories: ["breaking-bad"] },
     { id: "thumbnail-ideas",      title: "Thumbnail Ideas",   categories: ["Thumbnail Ideas"] },
     { id: "youtube-kids",         title: "YouTube Kids",      logo: "assets/logos/youtube-kids.png",       categories: ["YouTube Kids"] }
 ];
