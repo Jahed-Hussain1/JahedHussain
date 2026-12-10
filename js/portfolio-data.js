@@ -264,7 +264,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/twisted-metal-best-buds.webp",
         duration: "0:09",
-        views: 2284567,
+        views: 2284616,
         source: { type: "tiktok", id: "7522892937626209558" }
     },
     {
@@ -274,7 +274,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/twisted-metal-new-hair.webp",
         duration: "0:12",
-        views: 1264726,
+        views: 1264742,
         source: { type: "tiktok", id: "7524648554506358038" }
     },
     {
@@ -284,7 +284,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/mic-drop.webp",
         duration: "0:30",
-        views: 1260700,
+        views: 1260735,
         source: { type: "tiktok", id: "7541370242862189846" }
     },
 
@@ -295,7 +295,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/who-remembers-him.webp",
         duration: "0:19",
-        views: 1204466,
+        views: 1204711,
         source: { type: "tiktok", id: "7621129800052198678" }
     },
     {
@@ -305,7 +305,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/no-context.webp",
         duration: "0:30",
-        views: 1260096,
+        views: 1270580,
         source: { type: "tiktok", id: "7582543600211283222" }
     },
     {
@@ -315,7 +315,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/levelled-up.webp",
         duration: "0:25",
-        views: 684457,
+        views: 685152,
         source: { type: "tiktok", id: "7559572382126476566" }
     },
     {
@@ -325,7 +325,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/bouncers.webp",
         duration: "0:08",
-        views: 438716,
+        views: 438766,
         source: { type: "tiktok", id: "7532046445592038678" }
     },
 
@@ -336,7 +336,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/lucy-liu.webp",
         duration: "0:19",
-        views: 358969,
+        views: 359047,
         source: { type: "tiktok", id: "7577347259474545922" }
     },
 
@@ -347,7 +347,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/falcon.webp",
         duration: "0:44",
-        views: 367435,
+        views: 367791,
         source: { type: "tiktok", id: "7532047441575677206" }
     },
     {
@@ -357,7 +357,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/pizza.webp",
         duration: "0:45",
-        views: 312337,
+        views: 312455,
         source: { type: "tiktok", id: "7530184283424623894" }
     },
     {
@@ -367,7 +367,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/outlander1.webp",
         duration: "0:40",
-        views: 142897,
+        views: 143000,
         source: { type: "tiktok", id: "7613710717044215062" }
     },
     {
@@ -377,7 +377,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/thumbnails/reunion.webp",
         duration: "0:40",
-        views: 99233,
+        views: 99518,
         source: { type: "tiktok", id: "7532520055846784278" }
     },
 
@@ -547,7 +547,7 @@ window.PORTFOLIO_VIDEOS = [
         orientation: "9:16",
         thumbnail: "assets/tiktok/keep-digging.mp4",
         duration: "0:50",
-        views: 2131303,
+        views: 2132873,
         source: { type: "mp4", src: "assets/tiktok/keep-digging.mp4" }
     },
     {
@@ -558,7 +558,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/mikes-face.mp4",
         thumbnailTime: 21,  
         duration: "0:44",
-        views: 736255,
+        views: 737165,
         source: { type: "mp4", src: "assets/tiktok/mikes-face.mp4" }
     },
     {
@@ -569,7 +569,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/a-man-provides.mp4",
         thumbnailTime: 33,  
         duration: "0:37",
-        views: 696684,
+        views: 699057,
         source: { type: "mp4", src: "assets/tiktok/a-man-provides.mp4" }
     },
         {
@@ -580,7 +580,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/dying-man.mp4",
         thumbnailTime: 30,  
         duration: "0:42",
-        views: 533909,
+        views: 534607,
         source: { type: "mp4", src: "assets/tiktok/dying-man.mp4" }
     },
         {
@@ -591,7 +591,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/heated-steering.mp4",
         thumbnailTime: 39.5,  
         duration: "0:40",
-        views: 493124,
+        views: 493863,
         source: { type: "mp4", src: "assets/tiktok/heated-steering.mp4" }
     },
         {
@@ -602,7 +602,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/my-offer.mp4",
         thumbnailTime: 6,  
         duration: "0:38",
-        views: 371530,
+        views: 371787,
         source: { type: "mp4", src: "assets/tiktok/my-offer.mp4" }
     },
     {
@@ -613,7 +613,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/fredo.mp4",
         thumbnailTime: 33,  
         duration: "0:35",
-        views: 247399,
+        views: 247786,
         source: { type: "mp4", src: "assets/tiktok/fredo.mp4" }
     },
         {
@@ -624,7 +624,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/happy-meals.mp4",
         thumbnailTime: 44.5,  
         duration: "0:48",
-        views: 200661,
+        views: 200795,
         source: { type: "mp4", src: "assets/tiktok/happy-meals.mp4" }
     },
     {
@@ -635,7 +635,7 @@ window.PORTFOLIO_VIDEOS = [
         thumbnail: "assets/tiktok/viable-operation.mp4",
         thumbnailTime: 46.5,  
         duration: "0:47",
-        views: 192518,
+        views: 192579,
         source: { type: "mp4", src: "assets/tiktok/viable-operation.mp4" }
     },
 
